@@ -1,4 +1,14 @@
-# Kushmanmb - Repository Attribution
+<div align="center">
+
+  <img src="./285A72C5-BCE3-42AA-BC09-B0FAC73D1877.png" alt="BeyondGlobal" width="450">
+
+  <h3>Cybersecurity · Artificial Intelligence · Blockchain · Infrastructure · Human Impact</h3>
+
+  <strong>Engineering Beyond Boundaries. Building a Better Future.</strong>
+
+</div>
+
+<hr>
 
 [![Owner](https://img.shields.io/badge/Owner-Kushmanmb-blue)](https://github.com/Kushmanmb)
 [![Maintainer](https://img.shields.io/badge/Maintainer-Kushmanmb-green)](https://github.com/Kushmanmb)
