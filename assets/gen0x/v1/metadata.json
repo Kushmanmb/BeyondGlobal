@@ -1,0 +1,16 @@
+{
+    "name":  "GEN0X",
+    "description":  "GEN0X (GNX) - BeyondGlobal ecosystem token on Base Mainnet.",
+    "image":  "https://kushmanmb.github.io/BeyondGlobal/assets/gen0x/v1/logo.png",
+    "properties":  {
+                       "category":  "social",
+                       "baseAppContent":  {
+                                              "type":  "media",
+                                              "content":  "Let’s Change lives!!!",
+                                              "mentions":  [
+
+                                                           ]
+                                          }
+                   },
+    "symbol":  "GNX"
+}
